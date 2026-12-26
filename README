@@ -1,0 +1,41 @@
+# IBM HR Analytics Employee Attrition & Performance Analysis
+
+## Project Overview
+This project focuses on analyzing employee attrition and workforce performance using Microsoft Excel and Power BI.
+
+The project provides insights into employee demographics, job roles, salary distribution, job satisfaction, and employee attrition patterns through interactive dashboards.
+
+## Tools & Technologies
+- Microsoft Excel
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualization
+- Data Analysis
+
+## Project Files
+1. **Excel Dataset:** IBM HR Analytics Employee Attrition & Performance.
+2. **Power BI Project:** Interactive HR Analytics Dashboard.
+3. **Demo Video:** Demonstration of the Power BI dashboard.
+4. **Dashboard Screenshot:** Visual preview of the dashboard.
+
+## Key Analysis Areas
+- Employee Attrition Analysis
+- Department-wise Attrition
+- Job Role Analysis
+- Gender Analysis
+- Age Group Analysis
+- Salary Analysis
+- Job Satisfaction
+
+## Project Objective
+The main objective is to understand employee attrition patterns and identify workforce trends using data analysis and visualization.
+
+## Dashboard Preview
+![HR Analytics Dashboard](HR_Attrition_Dashboard.png)
+
+## Project Demonstration
+Watch the demonstration video available in this repository.
+
+## Conclusion
+This project demonstrates how Excel and Power BI can be used to transform HR data into meaningful insights and interactive visualizations.
