@@ -14,10 +14,10 @@ The project provides insights into employee demographics, job roles, salary dist
 - Data Analysis
 
 ## Project Files
-1. **Excel Dataset:** IBM HR Analytics Employee Attrition & Performance.
-2. **Power BI Project:** Interactive HR Analytics Dashboard.
-3. **Demo Video:** Demonstration of the Power BI dashboard.
-4. **Dashboard Screenshot:** Visual preview of the dashboard.
+1. **Modified Excel Dataset:** Contains the prepared and modified IBM HR Analytics Employee Attrition & Performance data.
+2. **Power BI Dashboard:** Interactive dashboard developed using Microsoft Power BI.
+3. **Demo Video:** Demonstration of dashboard features and visualizations.
+4. **Dashboard Screenshot:** Preview of the final dashboard.
 
 ## Key Analysis Areas
 - Employee Attrition Analysis
